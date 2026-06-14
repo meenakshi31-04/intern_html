@@ -1,0 +1,13 @@
+/* Auth Modal Component CSS */
+.auth-modal .modal-content {
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+.auth-modal .modal-header {
+    border-bottom: none;
+    padding: 30px 30px 0;
+}
+.auth-modal .modal-body {
+    padding: 20px 30px 30px;
+}

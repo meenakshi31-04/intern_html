@@ -1,0 +1,31 @@
+<!-- Navigation Component -->
+<nav class="navbar navbar-expand-lg navbar-landing fixed-top">
+    <div class="container">
+        <a class="navbar-brand text-primary" href="#">
+            <i class="bi bi-speedometer2"></i> Intern Attendance Tracker
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#features">Features</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+                <li class="nav-item">
+                    <button class="btn btn-outline-primary me-2" onclick="showAuthModal('login')">
+                        <i class="bi bi-box-arrow-in-right"></i> Login
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="btn btn-primary" onclick="showAuthModal('signup')">
+                        <i class="bi bi-person-plus"></i> Sign Up
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>

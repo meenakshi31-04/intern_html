@@ -1,0 +1,14 @@
+/* Footer Component CSS */
+footer.bg-dark {
+    background: #343a40 !important;
+    color: #f8f9fa;
+    padding: 40px 0;
+}
+footer.bg-dark .text-muted {
+    color: #e0e0e0 !important;
+}
+footer.bg-dark a,
+footer.bg-dark a:visited {
+    color: #ffd700;
+    text-decoration: underline;
+}
